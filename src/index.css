@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark;
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: red;
+  --color-secondary: teal;
+}
+/* navbar/ */
+a.active {
+  @apply bg-amber-100
+  text-blue-500
+  font-semibold;
+}
+
+/* custom button override */
+.btn-primary {
+  @apply bg-gradient-to-r from-[#632ee3] to-[#9f62f2] shadow-none border-none text-white;
+}
+.btn-primary:hover {
+  @apply opacity-90;
+}
+
